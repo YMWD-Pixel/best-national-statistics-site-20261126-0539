@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian — National Statistics of the United States</title>
+<meta name="description" content="Meridian is an independent national statistics portal for the United States: population, economy, labour, prices, trade and regions, with sourced figures and charts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span class="brand-text">
+        <span class="brand-name">Meridian</span>
+        <span class="brand-sub">National Statistics · United States</span>
+      </span>
+    </a>
+    <div class="masthead-tools">
+      <label class="search-box">
+        <span class="visually-hidden">Search indicators</span>
+        <input id="site-search" type="search" placeholder="Search indicators, e.g. inflation" autocomplete="off">
+      </label>
+      <p class="masthead-date">Updated 27 November 2026 · All figures sourced</p>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Sections">
+    <a href="#/" data-route="overview">Overview</a>
+    <a href="#/economy" data-route="economy">Economy</a>
+    <a href="#/population" data-route="population">Population</a>
+    <a href="#/labour" data-route="labour">Labour</a>
+    <a href="#/prices" data-route="prices">Prices</a>
+    <a href="#/trade" data-route="trade">Trade</a>
+    <a href="#/regions" data-route="regions">Regions</a>
+    <a href="#/sources" data-route="sources">Sources</a>
+  </nav>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p><strong>Meridian National Statistics</strong> — an independent statistics portal. Figures are drawn from
+    public releases of the World Bank, the U.S. Bureau of Economic Analysis, the Bureau of Labor Statistics,
+    the U.S. Census Bureau and the U.S. Treasury. Every figure on this site names its source and year.</p>
+    <p>Figures are rounded for display; see <a href="#/sources">Sources &amp; methods</a> for definitions,
+    vintages and the downloadable data file. This site works fully offline — no data is fetched from the network.</p>
+    <p class="footer-fine">© 2026 Meridian Statistics · <a href="data.csv" download>Download the data (CSV)</a></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="router.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
